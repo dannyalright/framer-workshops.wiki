@@ -1,4 +1,4 @@
-# Customising Bezier animation curves
+## Customising Bezier animation curves
 Framer provides some good defaults:
 - `Bezier.ease`
 - `Bezier.easeIn`
