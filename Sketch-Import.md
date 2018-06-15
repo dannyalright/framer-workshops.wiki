@@ -1,3 +1,5 @@
+[Official docs](https://framer.com/getstarted/guides/design/#importing)
+
 ## Shorthand for Sketch layers
 This line, placed after your Sketch import, will remove the need to prepend any ofyour Sketch layers with `sketch.` in Framer:
 ```
