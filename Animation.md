@@ -1,3 +1,5 @@
+[Official docs](https://framer.com/getstarted/guides/prototype#animate)
+
 ## Customising Bezier animation curves
 Framer provides some good defaults:
 - `Bezier.ease`
