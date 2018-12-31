@@ -1,3 +1,7 @@
+Linking prototypes together via hyperlinks.
+
+Here's how:
+
 ```
 someLayer.onTap ->
     document.location = "https://framer.cloud/NglUS/index.html"
